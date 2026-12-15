@@ -86,7 +86,19 @@
       "form-data": "^2.5.6"
     },
     "simple-git": "^4.0.2",
-    "socks": "^2.8.3"
+    "socks": "^2.8.3",
+    "engine.io": {
+      "ws": "^8.23.2"
+    },
+    "engine.io-client": {
+      "ws": "^8.23.2"
+    },
+    "socket.io-adapter": {
+      "ws": "^8.23.2"
+    },
+    "puppeteer": {
+      "ws": "^8.23.2"
+    }
   },
   "config": {
     "puppeteer_skip_chromium_download": true
